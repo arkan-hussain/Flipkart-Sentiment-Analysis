@@ -62,13 +62,6 @@ git init
 git add .
 git commit -m "Initial sentiment analysis project"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git remote add origin https://github.com/arkan-hussain/Flipkart-Sentiment-Analysis
 git push -u origin main
 ```
-
-Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` with your GitHub account and repository name.
-
-## Notes
-
-- The dataset is about 35 MB, which is under GitHub's single-file size limit.
-- If you make the repository public, choose a license before sharing or accepting contributions.
